@@ -15,7 +15,7 @@
 "R7","100R","prj_lib:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal","1"
 "R8","100k","prj_lib:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal","1"
 "R10-R14","2k","prj_lib:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal","5"
-"R64","10K","prj_lib:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal","1"
+"R15","10K","prj_lib:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal","1"
 "RV1-RV6","B10k","prj_lib:POT_16MM","6"
 "RV7","10k","Potentiometer_THT:Potentiometer_Runtron_RM-065_Vertical","1"
 "SW1","SW_Rotary_1x4_MP","prj_lib:Rotary Switch 3 Pole 4 Position ALPHA SR2511F","1"

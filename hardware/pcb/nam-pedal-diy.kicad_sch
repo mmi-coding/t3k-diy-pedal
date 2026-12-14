@@ -7961,7 +7961,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0914e6d4-d116-493c-a214-addf20d5764f")
-		(property "Reference" "R64"
+		(property "Reference" "R15"
 			(at 161.29 30.7086 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8025,7 +8025,7 @@
 		(instances
 			(project "nam-pedal-diy"
 				(path "/69172f4e-fbd9-4038-9d7c-4f10e9ef02b5"
-					(reference "R64")
+					(reference "R15")
 					(unit 1)
 				)
 			)

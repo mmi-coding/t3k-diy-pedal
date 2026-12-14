@@ -158,24 +158,26 @@
 		(tags "LED")
 		(property "Reference" "D5"
 			(at 1.27 3.8 90)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "a1faf092-6ff7-403b-9f26-1d1c046bf59d")
 			(effects
 				(font
 					(size 1 1)
 					(thickness 0.15)
 				)
+				(justify mirror)
 			)
 		)
 		(property "Value" "LED"
 			(at 1.27 2.3 90)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "a7d810bf-238a-44ed-b4b5-1aff9ae5a449")
 			(effects
 				(font
 					(size 1 1)
 					(thickness 0.15)
 				)
+				(justify mirror)
 			)
 		)
 		(property "Datasheet" ""
@@ -232,7 +234,7 @@
 				(width 0.1)
 				(type default)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "2365f141-5ba5-454f-8875-956b196ea39f")
 		)
 		(fp_arc
@@ -243,7 +245,7 @@
 				(width 0.12)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "ef5be3bc-130d-4059-82c0-e5a8ffac99f1")
 		)
 		(fp_arc
@@ -254,7 +256,7 @@
 				(width 0.12)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "8ed51c3c-3097-4497-a010-02ecbc7f5973")
 		)
 		(fp_rect
@@ -301,16 +303,16 @@
 			(uuid "1feb0cdb-d60f-445e-a502-35afe6c905de")
 		)
 		(fp_text user "K"
-			(at -1.403101 1.249162 0)
+			(at -1.403101 2.75 0)
 			(unlocked yes)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "6ed9a230-88cd-4854-8728-d62462cf39b5")
 			(effects
 				(font
 					(size 1 1)
 					(thickness 0.1)
 				)
-				(justify left bottom)
+				(justify left bottom mirror)
 			)
 		)
 		(fp_text user "${REFERENCE}"
@@ -5096,7 +5098,7 @@
 		(at 137.32 77.1 180)
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 7.62mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
-		(property "Reference" "R64"
+		(property "Reference" "R15"
 			(at 3.75 -0.75 180)
 			(layer "F.SilkS")
 			(uuid "526b39bf-8e45-402c-9583-702e1e5adbcb")
@@ -5775,24 +5777,26 @@
 		(tags "LED")
 		(property "Reference" "D4"
 			(at 1.27 3.8 90)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "3876bc3b-370b-472b-ac7e-478d1130dfa4")
 			(effects
 				(font
 					(size 1 1)
 					(thickness 0.15)
 				)
+				(justify mirror)
 			)
 		)
 		(property "Value" "LED"
 			(at 1.27 2.3 90)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "c8db830c-11fc-428c-8fe9-44e266d3a7f1")
 			(effects
 				(font
 					(size 1 1)
 					(thickness 0.15)
 				)
+				(justify mirror)
 			)
 		)
 		(property "Datasheet" ""
@@ -5849,7 +5853,7 @@
 				(width 0.1)
 				(type default)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "fa7de5ff-ce0b-41c7-b3ab-2772e06693ed")
 		)
 		(fp_arc
@@ -5860,7 +5864,7 @@
 				(width 0.12)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "6b8128b9-639d-41a1-8113-4e819c48ef21")
 		)
 		(fp_arc
@@ -5871,7 +5875,7 @@
 				(width 0.12)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "bb9b51af-95f4-43e7-8dfd-a3d119b2f1a7")
 		)
 		(fp_rect
@@ -5920,14 +5924,14 @@
 		(fp_text user "K"
 			(at -1.161101 -2.474838 0)
 			(unlocked yes)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "2c2181df-6613-4a64-bbc0-f78045c48fcb")
 			(effects
 				(font
 					(size 1 1)
 					(thickness 0.1)
 				)
-				(justify left bottom)
+				(justify left bottom mirror)
 			)
 		)
 		(fp_text user "${REFERENCE}"
@@ -7539,24 +7543,26 @@
 		(tags "LED")
 		(property "Reference" "D2"
 			(at 1.27 3.8 90)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "8b78430b-18f0-4087-a763-8aa9d772d86d")
 			(effects
 				(font
 					(size 1 1)
 					(thickness 0.15)
 				)
+				(justify mirror)
 			)
 		)
 		(property "Value" "LED"
 			(at 1.27 2.3 90)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "6a79bcc4-154b-4aa8-9252-28c0f8b0f67f")
 			(effects
 				(font
 					(size 1 1)
 					(thickness 0.15)
 				)
+				(justify mirror)
 			)
 		)
 		(property "Datasheet" ""
@@ -7613,7 +7619,7 @@
 				(width 0.1)
 				(type default)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "275f2acc-28eb-444c-b6f4-cda9c8ad577f")
 		)
 		(fp_arc
@@ -7624,7 +7630,7 @@
 				(width 0.12)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "241164c8-b434-4b4e-a4a6-c3f96f46d3de")
 		)
 		(fp_arc
@@ -7635,7 +7641,7 @@
 				(width 0.12)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "b1b91875-aa2f-4cce-b1b2-7bc90849b6a8")
 		)
 		(fp_rect
@@ -7684,14 +7690,14 @@
 		(fp_text user "K"
 			(at -1.203101 -2.483838 0)
 			(unlocked yes)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "4d73f40a-04dc-4146-bfc2-02ea06621ae4")
 			(effects
 				(font
 					(size 1 1)
 					(thickness 0.1)
 				)
-				(justify left bottom)
+				(justify left bottom mirror)
 			)
 		)
 		(fp_text user "${REFERENCE}"
@@ -9457,24 +9463,26 @@
 		(tags "LED")
 		(property "Reference" "D6"
 			(at 1.27 3.8 90)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "42d4b831-8ea4-41ef-9ee9-2d6aa270250c")
 			(effects
 				(font
 					(size 1 1)
 					(thickness 0.15)
 				)
+				(justify mirror)
 			)
 		)
 		(property "Value" "LED"
 			(at 1.27 2.3 90)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "79bf71b8-207e-43aa-a969-ee3c8e7cd8c2")
 			(effects
 				(font
 					(size 1 1)
 					(thickness 0.15)
 				)
+				(justify mirror)
 			)
 		)
 		(property "Datasheet" ""
@@ -9531,7 +9539,7 @@
 				(width 0.1)
 				(type default)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "c54d522b-0f51-4728-ba0d-83566f73cf87")
 		)
 		(fp_arc
@@ -9542,7 +9550,7 @@
 				(width 0.12)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "f579994f-ffc2-4eb9-b68c-e70a0065c23b")
 		)
 		(fp_arc
@@ -9553,7 +9561,7 @@
 				(width 0.12)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "0a1d4ae8-8cf5-475a-b7bb-52eeb1859c0e")
 		)
 		(fp_rect
@@ -9602,14 +9610,14 @@
 		(fp_text user "K"
 			(at -1.155101 -2.465838 0)
 			(unlocked yes)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "4886c282-9d49-4981-9daf-977e0cee2806")
 			(effects
 				(font
 					(size 1 1)
 					(thickness 0.1)
 				)
-				(justify left bottom)
+				(justify left bottom mirror)
 			)
 		)
 		(fp_text user "${REFERENCE}"
@@ -10861,24 +10869,26 @@
 		(tags "LED")
 		(property "Reference" "D3"
 			(at 1.27 3.8 90)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "79cc0c15-1629-41c4-870a-9d568ea735cc")
 			(effects
 				(font
 					(size 1 1)
 					(thickness 0.15)
 				)
+				(justify mirror)
 			)
 		)
 		(property "Value" "LED"
 			(at 1.27 2.3 90)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "3011a02b-92ea-4137-8b92-d8b0df6b87a6")
 			(effects
 				(font
 					(size 1 1)
 					(thickness 0.15)
 				)
+				(justify mirror)
 			)
 		)
 		(property "Datasheet" ""
@@ -10935,7 +10945,7 @@
 				(width 0.1)
 				(type default)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "158a4819-42ef-4c36-85e2-23dfa1032b48")
 		)
 		(fp_arc
@@ -10946,7 +10956,7 @@
 				(width 0.12)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "1d895b6d-9b9f-4544-9da6-8a50cc4380cc")
 		)
 		(fp_arc
@@ -10957,7 +10967,7 @@
 				(width 0.12)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "0a88c07c-5dcc-4ce0-952f-8c7e79f90c54")
 		)
 		(fp_rect
@@ -11006,14 +11016,14 @@
 		(fp_text user "K"
 			(at -1.111101 -2.518838 0)
 			(unlocked yes)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "657315fe-c424-4ebe-9b51-a231c78d6d40")
 			(effects
 				(font
 					(size 1 1)
 					(thickness 0.1)
 				)
-				(justify left bottom)
+				(justify left bottom mirror)
 			)
 		)
 		(fp_text user "${REFERENCE}"
@@ -13269,14 +13279,14 @@
 		(descr "<b>Potentiometer</b>\n<p>potentiometer for showing off-board connections")
 		(property "Reference" "RV2"
 			(at 6.9 2.53 0)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "6e5bbea2-9945-4950-bb9c-12770cc15669")
 			(effects
 				(font
 					(size 1 1)
 					(thickness 0.15)
 				)
-				(justify left)
+				(justify left mirror)
 			)
 		)
 		(property "Value" "B10k"
@@ -13361,13 +13371,14 @@
 		(property "Field7" "OUT_VOL"
 			(at 0 -2.9 0)
 			(unlocked yes)
-			(layer "F.SilkS" knockout)
+			(layer "B.SilkS" knockout)
 			(uuid "2c906578-6c86-4655-b5e6-3f43ce715460")
 			(effects
 				(font
 					(size 1 1)
 					(thickness 0.15)
 				)
+				(justify mirror)
 			)
 		)
 		(property ki_fp_filters "Potentiometer*")
@@ -13389,7 +13400,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "44e5f4bb-7c27-4a90-9361-904a78e5e527")
 		)
 		(fp_line
@@ -13399,7 +13410,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "dbeb03c3-2804-4062-b740-c11edfbaaa0b")
 		)
 		(fp_line
@@ -13409,7 +13420,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "3339d3b0-6e8d-4ca1-ae9b-0f89545312bc")
 		)
 		(fp_line
@@ -13419,7 +13430,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "5538e513-0b7b-481e-bd28-6665e925392e")
 		)
 		(fp_line
@@ -13429,7 +13440,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "550e1679-f8cf-4bde-bffe-daad62b15368")
 		)
 		(fp_line
@@ -13439,7 +13450,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "c7352f8f-da3b-4ece-b304-ca35131b0938")
 		)
 		(fp_line
@@ -13449,7 +13460,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "a29faf5d-1c3f-4078-ad0f-6ae50b2e367a")
 		)
 		(fp_line
@@ -13459,7 +13470,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "f8d36157-cc81-4682-8e06-8860a67aa3e9")
 		)
 		(fp_line
@@ -13469,7 +13480,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "0669c62e-e7d4-4e34-b76b-51a713109c8a")
 		)
 		(fp_line
@@ -13479,7 +13490,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "0e71c694-f79b-4d26-8998-bceac9ce42c1")
 		)
 		(fp_line
@@ -13489,7 +13500,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "098516db-e291-48e5-9827-025eab3dac8b")
 		)
 		(fp_line
@@ -13499,7 +13510,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "712f911f-a8b7-4616-a2bb-12b3bbc2256a")
 		)
 		(fp_line
@@ -13509,7 +13520,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "334b85ed-35fd-41f5-9499-a4f94cb33ae3")
 		)
 		(fp_line
@@ -13519,7 +13530,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "da20c67d-1eaf-4e48-b9c3-6da2f70319e0")
 		)
 		(fp_line
@@ -13529,7 +13540,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "61cc2af6-1d2a-40b6-a7d5-2e5e9954d680")
 		)
 		(fp_line
@@ -13539,7 +13550,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "68dfb454-2761-49c2-ae91-bcb786b9a89c")
 		)
 		(fp_line
@@ -13549,7 +13560,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "9781dbf2-ae98-4c32-acda-cbfa91c1fed5")
 		)
 		(fp_line
@@ -13559,7 +13570,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "e8f9c896-9245-4b59-9d8a-ddf30c970b37")
 		)
 		(fp_line
@@ -13569,7 +13580,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "9958fa25-e5c3-4085-b5fb-305a74a318d6")
 		)
 		(fp_line
@@ -13579,7 +13590,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "9ce304b3-71ec-40ae-a8fd-6453b6f78de9")
 		)
 		(fp_line
@@ -13589,7 +13600,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "552b2a74-9a9d-43d5-9b1c-eacf59d27bf6")
 		)
 		(fp_line
@@ -13599,7 +13610,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "f76452c1-3491-4ad2-8132-6bb6dc0b1b19")
 		)
 		(fp_line
@@ -13609,7 +13620,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "0701ccb3-ad6f-4ae1-b8e0-168bb421a3dd")
 		)
 		(fp_line
@@ -13619,29 +13630,31 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "1d533085-c265-4086-a99e-664775dbe6c5")
 		)
 		(fp_text user "1"
 			(at 7.2 0.1 0)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "70d41a1d-af3d-46c8-8886-3b974920f1a0")
 			(effects
 				(font
 					(size 0.715264 0.715264)
 					(thickness 0.097536)
 				)
+				(justify mirror)
 			)
 		)
 		(fp_text user "3"
 			(at -7.25 0 0)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "1a5eac58-c447-436c-b72f-87bb6d8226e1")
 			(effects
 				(font
 					(size 0.715264 0.715264)
 					(thickness 0.097536)
 				)
+				(justify mirror)
 			)
 		)
 		(pad "1" thru_hole circle
@@ -13701,14 +13714,14 @@
 		(descr "<b>Potentiometer</b>\n<p>potentiometer for showing off-board connections")
 		(property "Reference" "RV6"
 			(at 1.65 2.53 0)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "70818679-5bbe-4b99-a8cf-b6a067c20192")
 			(effects
 				(font
 					(size 1 1)
 					(thickness 0.15)
 				)
-				(justify left)
+				(justify left mirror)
 			)
 		)
 		(property "Value" "B10k"
@@ -13793,13 +13806,14 @@
 		(property "Field7" "NOISE_GATE"
 			(at 0 -3.1 0)
 			(unlocked yes)
-			(layer "F.SilkS" knockout)
+			(layer "B.SilkS" knockout)
 			(uuid "096339ea-6e55-4de5-8a91-6d2f3f44eb17")
 			(effects
 				(font
 					(size 1 1)
 					(thickness 0.15)
 				)
+				(justify mirror)
 			)
 		)
 		(property ki_fp_filters "Potentiometer*")
@@ -13821,7 +13835,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "0c5941c0-bab3-4f18-bec7-8e874aa1b2cf")
 		)
 		(fp_line
@@ -13831,7 +13845,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "ddf15b60-5b49-4934-8b47-4e73a99a63fd")
 		)
 		(fp_line
@@ -13841,7 +13855,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "9cb47011-7d58-43d2-ad9a-a01cd4735762")
 		)
 		(fp_line
@@ -13851,7 +13865,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "fe142367-4870-47d0-904c-d2c3fbc3c1bc")
 		)
 		(fp_line
@@ -13861,7 +13875,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "498f69cf-0068-4d5f-bbd0-9c43aff0b46b")
 		)
 		(fp_line
@@ -13871,7 +13885,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "6a48ef99-3919-47de-985c-86ef840f1375")
 		)
 		(fp_line
@@ -13881,7 +13895,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "326c47ba-521d-4f37-b637-3f5f03528070")
 		)
 		(fp_line
@@ -13891,7 +13905,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "e61235cd-dc86-464e-a140-06f198d95105")
 		)
 		(fp_line
@@ -13901,7 +13915,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "47294568-219d-4bc8-aa8b-07a29013441f")
 		)
 		(fp_line
@@ -13911,7 +13925,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "d6b09dc0-c032-4ee9-b4b2-5336d674299e")
 		)
 		(fp_line
@@ -13921,7 +13935,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "625a113a-6c78-40ec-b4a9-9b7a74abc982")
 		)
 		(fp_line
@@ -13931,7 +13945,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "a3dc7b34-a3c7-47cb-8664-0cfc3a4651e7")
 		)
 		(fp_line
@@ -13941,7 +13955,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "1b53ab9e-c1ea-4a8b-98a2-dd2db0212ba3")
 		)
 		(fp_line
@@ -13951,7 +13965,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "4007bfa2-eb9c-4157-aa5d-45e9cdbb795e")
 		)
 		(fp_line
@@ -13961,7 +13975,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "ab48760f-f9fd-46f5-abda-99c868fd5042")
 		)
 		(fp_line
@@ -13971,7 +13985,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "eab65581-cce1-49e7-9d77-39a23492f69e")
 		)
 		(fp_line
@@ -13981,7 +13995,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "0d34bbca-00a2-4e1f-b45e-0cb03b0115c8")
 		)
 		(fp_line
@@ -13991,7 +14005,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "aec9422a-af11-4b1c-a5e5-6e1011685283")
 		)
 		(fp_line
@@ -14001,7 +14015,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "15728cfb-79f3-4d7d-9e33-26d04da505a9")
 		)
 		(fp_line
@@ -14011,7 +14025,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "ea8e4b38-1d10-48bb-a59e-f78c980e250a")
 		)
 		(fp_line
@@ -14021,7 +14035,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "4bea4f50-04c4-419a-aed8-1d99cc9610a8")
 		)
 		(fp_line
@@ -14031,7 +14045,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "88e9ab70-4159-4ef1-a017-29fd35d01988")
 		)
 		(fp_line
@@ -14041,7 +14055,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "4a99ac33-aa4b-4e76-9aa6-3ee8e157a9be")
 		)
 		(fp_line
@@ -14051,29 +14065,31 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "7c79d02e-536d-4709-84e1-efa68bba1c99")
 		)
 		(fp_text user "1"
 			(at 7.2 0.1 0)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "a3bbd4bd-b524-4525-b4c4-69deb5055cd8")
 			(effects
 				(font
 					(size 0.715264 0.715264)
 					(thickness 0.097536)
 				)
+				(justify mirror)
 			)
 		)
 		(fp_text user "3"
 			(at -7.25 0 0)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "7b4e80db-e6ff-429f-8287-f39806ab10ce")
 			(effects
 				(font
 					(size 0.715264 0.715264)
 					(thickness 0.097536)
 				)
+				(justify mirror)
 			)
 		)
 		(pad "1" thru_hole circle
@@ -14133,14 +14149,14 @@
 		(descr "<b>Potentiometer</b>\n<p>potentiometer for showing off-board connections")
 		(property "Reference" "RV5"
 			(at 6.9 2.53 0)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "77eee32b-ba21-4f9d-89e6-2eae35089da3")
 			(effects
 				(font
 					(size 1 1)
 					(thickness 0.15)
 				)
-				(justify left)
+				(justify left mirror)
 			)
 		)
 		(property "Value" "B10k"
@@ -14225,13 +14241,14 @@
 		(property "Field7" "TREBLE"
 			(at 0 2.9 0)
 			(unlocked yes)
-			(layer "F.SilkS" knockout)
+			(layer "B.SilkS" knockout)
 			(uuid "16e5d160-ed2e-43b5-b473-453c347dd42a")
 			(effects
 				(font
 					(size 1 1)
 					(thickness 0.15)
 				)
+				(justify mirror)
 			)
 		)
 		(property ki_fp_filters "Potentiometer*")
@@ -14253,7 +14270,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "3dd7091c-6312-4dec-8f2a-3503bb02799a")
 		)
 		(fp_line
@@ -14263,7 +14280,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "ea4e26d4-d80d-44a2-a6f8-93d72f714450")
 		)
 		(fp_line
@@ -14273,7 +14290,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "75a1349f-ed78-4d1e-81f4-9e681160dd4a")
 		)
 		(fp_line
@@ -14283,7 +14300,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "d93c10ec-eded-482b-94db-cf66641eecac")
 		)
 		(fp_line
@@ -14293,7 +14310,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "85d199a9-641a-46ff-a752-517f16c00eac")
 		)
 		(fp_line
@@ -14303,7 +14320,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "9f419bb1-4347-4235-974e-b8ece7fb38c4")
 		)
 		(fp_line
@@ -14313,7 +14330,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "51eabe75-092f-44c1-a033-2086e2631d6e")
 		)
 		(fp_line
@@ -14323,7 +14340,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "6a41de67-a89d-4b54-9898-70da4624e18f")
 		)
 		(fp_line
@@ -14333,7 +14350,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "76b10534-411b-4273-9150-baf4a9dc3a85")
 		)
 		(fp_line
@@ -14343,7 +14360,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "cde9da94-8dcf-45b3-936c-879cacf07b14")
 		)
 		(fp_line
@@ -14353,7 +14370,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "109c3172-610f-40ba-b7b9-301fb4153aec")
 		)
 		(fp_line
@@ -14363,7 +14380,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "466e040b-e9d2-4606-8382-84b035f8caa4")
 		)
 		(fp_line
@@ -14373,7 +14390,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "2bfc349c-1c2f-4745-a31f-7544c836d18d")
 		)
 		(fp_line
@@ -14383,7 +14400,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "f563bac5-353c-4a6b-8cac-a0d31c78d146")
 		)
 		(fp_line
@@ -14393,7 +14410,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "26e4d71e-46e9-4c25-80c1-aac95ff2552a")
 		)
 		(fp_line
@@ -14403,7 +14420,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "9a0fc65f-305f-4002-835b-41efd75c6dd7")
 		)
 		(fp_line
@@ -14413,7 +14430,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "22fbe336-238c-4ef3-aa1a-ee970999cc5e")
 		)
 		(fp_line
@@ -14423,7 +14440,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "391a03cd-2118-45b5-b684-83ead975207c")
 		)
 		(fp_line
@@ -14433,7 +14450,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "1b1e7529-f156-412b-954d-acc9391dee23")
 		)
 		(fp_line
@@ -14443,7 +14460,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "5dfa53c6-a001-45db-9f7a-f70f83725853")
 		)
 		(fp_line
@@ -14453,7 +14470,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "5afb1b4f-c1b6-4682-b954-f4c581fff14f")
 		)
 		(fp_line
@@ -14463,7 +14480,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "db7f24ea-ba54-473f-83c7-df6481db80c6")
 		)
 		(fp_line
@@ -14473,7 +14490,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "5912e318-660a-4a72-bdb9-030f6a7e171a")
 		)
 		(fp_line
@@ -14483,29 +14500,31 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "ee1810ef-c561-452b-9dec-db003dda093c")
 		)
 		(fp_text user "1"
 			(at 7.2 0.1 0)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "abaa52a0-e2b3-4310-bcb4-fcb1d9c3c7ba")
 			(effects
 				(font
 					(size 0.715264 0.715264)
 					(thickness 0.097536)
 				)
+				(justify mirror)
 			)
 		)
 		(fp_text user "3"
 			(at -7.25 0 0)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "8fbb68aa-98e2-4ee0-af89-0eb7a64a46e8")
 			(effects
 				(font
 					(size 0.715264 0.715264)
 					(thickness 0.097536)
 				)
+				(justify mirror)
 			)
 		)
 		(pad "1" thru_hole circle
@@ -14565,14 +14584,14 @@
 		(descr "<b>Potentiometer</b>\n<p>potentiometer for showing off-board connections")
 		(property "Reference" "RV4"
 			(at 6.9 2.53 0)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "2d4d29f0-ab62-456a-8278-93e75fb0f4e6")
 			(effects
 				(font
 					(size 1 1)
 					(thickness 0.15)
 				)
-				(justify left)
+				(justify left mirror)
 			)
 		)
 		(property "Value" "B10k"
@@ -14657,13 +14676,14 @@
 		(property "Field7" "MID"
 			(at 0 3 0)
 			(unlocked yes)
-			(layer "F.SilkS" knockout)
+			(layer "B.SilkS" knockout)
 			(uuid "0d5b3810-cb13-44ec-ab0a-9f72c970cf6c")
 			(effects
 				(font
 					(size 1 1)
 					(thickness 0.15)
 				)
+				(justify mirror)
 			)
 		)
 		(property ki_fp_filters "Potentiometer*")
@@ -14685,7 +14705,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "281b621c-e906-4a88-be6b-1527bb74b9f0")
 		)
 		(fp_line
@@ -14695,7 +14715,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "8fac2543-2d41-4bb2-85d6-72b8cfc1243a")
 		)
 		(fp_line
@@ -14705,7 +14725,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "0ca67f8d-cbad-430e-b498-00ef882d9da0")
 		)
 		(fp_line
@@ -14715,7 +14735,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "db00cbd8-4d93-47b3-a978-9d0cb453c2fc")
 		)
 		(fp_line
@@ -14725,7 +14745,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "70eccd0f-bdf3-4a81-890a-1b895b3aa405")
 		)
 		(fp_line
@@ -14735,7 +14755,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "defc8289-c80a-4698-97f5-f7ab1b1666e5")
 		)
 		(fp_line
@@ -14745,7 +14765,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "dfc7d4c5-8719-4ecb-99eb-8fabe2586bfc")
 		)
 		(fp_line
@@ -14755,7 +14775,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "e1583f86-9875-42e5-ab44-92ca03dd5360")
 		)
 		(fp_line
@@ -14765,7 +14785,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "244b91a3-d1e1-46d6-aa0f-c5f0fa3b3c72")
 		)
 		(fp_line
@@ -14775,7 +14795,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "679f0b74-db3e-4691-b52d-0c42fe479fc7")
 		)
 		(fp_line
@@ -14785,7 +14805,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "7a090df2-3ed7-4700-9b8b-32ecd7d2d68e")
 		)
 		(fp_line
@@ -14795,7 +14815,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "fcf2691a-3587-4cc6-9d2c-ed41ba526ac7")
 		)
 		(fp_line
@@ -14805,7 +14825,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "35f601ff-514b-4c8e-bf80-99c07e56c19e")
 		)
 		(fp_line
@@ -14815,7 +14835,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "7457f5fb-432c-4cfd-8e66-960fdc059c28")
 		)
 		(fp_line
@@ -14825,7 +14845,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "40640c36-2615-43e8-8e31-9e29076e4b54")
 		)
 		(fp_line
@@ -14835,7 +14855,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "e28aeac7-8d37-4695-8d17-08831b432423")
 		)
 		(fp_line
@@ -14845,7 +14865,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "67c0b1fc-f230-4b05-9b5e-c17086ace318")
 		)
 		(fp_line
@@ -14855,7 +14875,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "c166af6b-8535-4793-bc40-bf72c272a559")
 		)
 		(fp_line
@@ -14865,7 +14885,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "f178e979-0853-4c8c-b6d0-939bf0631006")
 		)
 		(fp_line
@@ -14875,7 +14895,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "f5963b7f-2a63-401d-aaa9-47532521ad8a")
 		)
 		(fp_line
@@ -14885,7 +14905,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "25831e84-c9c8-49a2-a51a-4d9b11c3daa6")
 		)
 		(fp_line
@@ -14895,7 +14915,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "69b34f69-6cad-4f5f-beb4-996c3ce83291")
 		)
 		(fp_line
@@ -14905,7 +14925,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "756e7f40-b680-4961-979a-edbdade1dc9e")
 		)
 		(fp_line
@@ -14915,29 +14935,31 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "e05e5781-e141-4c29-8a72-2109642e600a")
 		)
 		(fp_text user "1"
 			(at 7.2 0.1 0)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "261674a4-0d56-4574-8a1c-38f21128a244")
 			(effects
 				(font
 					(size 0.715264 0.715264)
 					(thickness 0.097536)
 				)
+				(justify mirror)
 			)
 		)
 		(fp_text user "3"
 			(at -7.25 0 0)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "0b5720cf-071f-4829-ad55-70c056f56084")
 			(effects
 				(font
 					(size 0.715264 0.715264)
 					(thickness 0.097536)
 				)
+				(justify mirror)
 			)
 		)
 		(pad "1" thru_hole circle
@@ -14997,14 +15019,14 @@
 		(descr "<b>Potentiometer</b>\n<p>potentiometer for showing off-board connections")
 		(property "Reference" "RV1"
 			(at 6.9 2.53 0)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "00c3bfee-0589-49da-bd08-cedf8fbd9abf")
 			(effects
 				(font
 					(size 1 1)
 					(thickness 0.15)
 				)
-				(justify left)
+				(justify left mirror)
 			)
 		)
 		(property "Value" "B10k"
@@ -15089,13 +15111,14 @@
 		(property "Field7" "INPUT_VOL"
 			(at 0 -3.1 0)
 			(unlocked yes)
-			(layer "F.SilkS" knockout)
+			(layer "B.SilkS" knockout)
 			(uuid "648bfc05-ef55-4272-bff2-60ee6eb49a23")
 			(effects
 				(font
 					(size 1 1)
 					(thickness 0.15)
 				)
+				(justify mirror)
 			)
 		)
 		(property ki_fp_filters "Potentiometer*")
@@ -15117,7 +15140,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "c3d8b473-5aeb-4fe1-ab11-1971103b28ee")
 		)
 		(fp_line
@@ -15127,7 +15150,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "df551458-f460-40d8-8642-b5d5beeca52c")
 		)
 		(fp_line
@@ -15137,7 +15160,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "60c25612-6386-42a5-ba92-3467b239c121")
 		)
 		(fp_line
@@ -15147,7 +15170,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "b5b63e17-0ab0-4b92-8b11-708f2e126a28")
 		)
 		(fp_line
@@ -15157,7 +15180,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "e4184736-5330-4cc9-abd3-5ae365a2926f")
 		)
 		(fp_line
@@ -15167,7 +15190,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "e979b3b6-4e7c-4404-8827-538dd9e3aaf9")
 		)
 		(fp_line
@@ -15177,7 +15200,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "82789b00-a6e5-4775-a8b6-277d00307eac")
 		)
 		(fp_line
@@ -15187,7 +15210,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "d4564f6e-d889-4ec6-b266-1c545cfac3ff")
 		)
 		(fp_line
@@ -15197,7 +15220,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "2ee3db44-a0cd-4533-bdda-b8625a3fa31f")
 		)
 		(fp_line
@@ -15207,7 +15230,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "7ad94b40-2b31-46f5-bf2d-0b63faea4474")
 		)
 		(fp_line
@@ -15217,7 +15240,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "0b25dc7b-a63e-4fe6-9fc5-2766c729ed9d")
 		)
 		(fp_line
@@ -15227,7 +15250,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "36b9413c-7b8d-46cc-b368-9d57f58c6f8b")
 		)
 		(fp_line
@@ -15237,7 +15260,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "d94695d7-304d-4ca1-afae-0c474b981cff")
 		)
 		(fp_line
@@ -15247,7 +15270,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "f40154d3-1b14-41c9-a9fc-fd8d8b56d544")
 		)
 		(fp_line
@@ -15257,7 +15280,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "1af00863-2a2a-4792-87dc-325b46b8e9c0")
 		)
 		(fp_line
@@ -15267,7 +15290,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "b61a69ba-a9e2-4fe3-b0e5-2bac6178481d")
 		)
 		(fp_line
@@ -15277,7 +15300,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "8147f406-0e08-4626-a92e-3687d7f79055")
 		)
 		(fp_line
@@ -15287,7 +15310,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "c40ba051-8b22-4a56-99a3-ae9c5790af67")
 		)
 		(fp_line
@@ -15297,7 +15320,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "08069613-3735-44a7-9ee4-9f87d5a265a6")
 		)
 		(fp_line
@@ -15307,7 +15330,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "83b6e330-4694-4042-a634-fe42d640576d")
 		)
 		(fp_line
@@ -15317,7 +15340,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "0d2adb59-3472-4f9c-9824-7f7ecd1682a2")
 		)
 		(fp_line
@@ -15327,7 +15350,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "415341d9-d81c-4392-b3a3-f1f64e2cd28c")
 		)
 		(fp_line
@@ -15337,7 +15360,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "378562ad-e645-4463-ab52-9912dc046a75")
 		)
 		(fp_line
@@ -15347,29 +15370,31 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "df65d2ad-edcc-447a-8ee9-194c5c7c626c")
 		)
 		(fp_text user "1"
 			(at 7.2 0.1 0)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "ff361142-6eef-4c29-8c27-9ac5e76bbeaf")
 			(effects
 				(font
 					(size 0.715264 0.715264)
 					(thickness 0.097536)
 				)
+				(justify mirror)
 			)
 		)
 		(fp_text user "3"
 			(at -7.25 0 0)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "229b829a-bc8d-4e99-8cea-1bcdb10c77d5")
 			(effects
 				(font
 					(size 0.715264 0.715264)
 					(thickness 0.097536)
 				)
+				(justify mirror)
 			)
 		)
 		(pad "1" thru_hole circle
@@ -15429,14 +15454,14 @@
 		(descr "<b>Potentiometer</b>\n<p>potentiometer for showing off-board connections")
 		(property "Reference" "RV3"
 			(at 6.9 2.53 0)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "9cf32496-ba5d-48bf-ae2a-ef5c15f6d64d")
 			(effects
 				(font
 					(size 1 1)
 					(thickness 0.15)
 				)
-				(justify left)
+				(justify left mirror)
 			)
 		)
 		(property "Value" "B10k"
@@ -15521,13 +15546,14 @@
 		(property "Field7" "BASS"
 			(at 0 3.007899 0)
 			(unlocked yes)
-			(layer "F.SilkS" knockout)
+			(layer "B.SilkS" knockout)
 			(uuid "d2c4d8d2-7e91-4c2f-af03-3352569ffa8d")
 			(effects
 				(font
 					(size 1 1)
 					(thickness 0.15)
 				)
+				(justify mirror)
 			)
 		)
 		(property ki_fp_filters "Potentiometer*")
@@ -15549,7 +15575,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "607c9ee7-4a0b-4dd3-8a42-d9d5180d2def")
 		)
 		(fp_line
@@ -15559,7 +15585,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "e816c02f-e000-4e10-adad-ba192f493df6")
 		)
 		(fp_line
@@ -15569,7 +15595,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "0031d7ab-e029-48ac-96cf-6930767d2cc7")
 		)
 		(fp_line
@@ -15579,7 +15605,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "7d1d06c2-7859-4a19-8482-ae05b97868db")
 		)
 		(fp_line
@@ -15589,7 +15615,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "a0282bc3-8b70-4da2-a62d-a75bab578a96")
 		)
 		(fp_line
@@ -15599,7 +15625,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "e5e4d224-4a5f-4aa4-acb6-7f199cd77fa5")
 		)
 		(fp_line
@@ -15609,7 +15635,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "2925effe-718a-4ed9-a36e-c7358f92ae1f")
 		)
 		(fp_line
@@ -15619,7 +15645,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "cf7d06db-f883-4443-845d-5a54f6c7fc83")
 		)
 		(fp_line
@@ -15629,7 +15655,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "89f7a061-7148-421d-9669-80372d322b1e")
 		)
 		(fp_line
@@ -15639,7 +15665,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "cf23a6ba-f62e-4ef0-9e03-a74ca4ff53e8")
 		)
 		(fp_line
@@ -15649,7 +15675,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "19c8b7fe-581e-4c46-b50d-4ddcfbfb2189")
 		)
 		(fp_line
@@ -15659,7 +15685,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "4ce6a8b1-d09f-42b8-9c0e-2f3810490b2f")
 		)
 		(fp_line
@@ -15669,7 +15695,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "7bb5e09e-2170-4ac7-bf5d-07fac3d63cc2")
 		)
 		(fp_line
@@ -15679,7 +15705,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "c65adb6c-81e8-46db-8a2c-7fc894dd1a77")
 		)
 		(fp_line
@@ -15689,7 +15715,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "84d2f228-5413-4f54-9576-c23f9350b913")
 		)
 		(fp_line
@@ -15699,7 +15725,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "fea7029b-7672-48b9-8fe5-d45dde7c8990")
 		)
 		(fp_line
@@ -15709,7 +15735,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "1248701b-7e83-4296-a6d8-9603990de4a2")
 		)
 		(fp_line
@@ -15719,7 +15745,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "e05a4e7e-a076-4d59-87cc-f254c6211e69")
 		)
 		(fp_line
@@ -15729,7 +15755,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "9b8bf952-c416-4337-a193-1d68a39fd57d")
 		)
 		(fp_line
@@ -15739,7 +15765,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "cdf99647-5da9-4a5a-b52e-5671037ed6e2")
 		)
 		(fp_line
@@ -15749,7 +15775,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "0d941107-2ea0-4ae8-968b-8499b0c7cf16")
 		)
 		(fp_line
@@ -15759,7 +15785,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "49eeb1db-9a48-49d9-9f37-024b0858eb55")
 		)
 		(fp_line
@@ -15769,7 +15795,7 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "c351feeb-6d64-4675-af6d-b30497bbc1d5")
 		)
 		(fp_line
@@ -15779,29 +15805,31 @@
 				(width 0.127)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "edc3994b-bc7c-425d-b22b-d841bf7d13c1")
 		)
 		(fp_text user "1"
 			(at 7.2 0.1 0)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "5991c096-1e70-4360-8074-e5bda6075e66")
 			(effects
 				(font
 					(size 0.715264 0.715264)
 					(thickness 0.097536)
 				)
+				(justify mirror)
 			)
 		)
 		(fp_text user "3"
 			(at -7.25 0 0)
-			(layer "F.SilkS")
+			(layer "B.SilkS")
 			(uuid "bfbeacb4-42de-4130-8f77-8d68abe32be5")
 			(effects
 				(font
 					(size 0.715264 0.715264)
 					(thickness 0.097536)
 				)
+				(justify mirror)
 			)
 		)
 		(pad "1" thru_hole circle
