@@ -400,6 +400,7 @@ h1, h2, h3, p { margin: 0; }
 }
 
 .preset-rename { display: flex; align-items: center; gap: 10px; margin-bottom: 16px; }
+.text-input,
 .preset-rename input {
   flex: 1;
   min-width: 0;
@@ -410,6 +411,8 @@ h1, h2, h3, p { margin: 0; }
   background: var(--raised);
   font-size: 13px;
 }
+
+.dialog .text-input { flex: none; }
 
 /* Preset list in the pedal panel */
 .presets {

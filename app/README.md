@@ -49,10 +49,12 @@ to update.
 
 ```bash
 cd app
-cp env.example .env   # fill in VITE_PUBLISHABLE_KEY
 npm install
 npm run dev           # http://localhost:3001
 ```
+
+Enter your publishable key with **API key** in the app's header. It is saved in the browser.
+`VITE_PUBLISHABLE_KEY` in `.env` (see `env.example`) still works, and a key entered in the app wins over it.
 
 ## Deploying
 

@@ -12,6 +12,7 @@ import { readBankDirectory } from './lib/serial';
 import { resolvePedalBank } from './lib/sync';
 import { loadPresets, savePresets } from './lib/store';
 import { Header } from './components/Header';
+import { ApiKeyDialog } from './components/ApiKeyDialog';
 import { Splash } from './components/Splash';
 import { Chain } from './components/Chain';
 import { BlockDetail } from './components/BlockDetail';
@@ -58,6 +59,7 @@ export default function App() {
   const [browsing, setBrowsing] = useState(returning);
   const [syncing, setSyncing] = useState(false);
   const [flashOpen, setFlashOpen] = useState(false);
+  const [keyOpen, setKeyOpen] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [notice, setNotice] = useState<string | null>(null);
 
@@ -218,6 +220,10 @@ export default function App() {
 
   const open = (options: OAuthOptions, returnData?: { preset: number; slot: Slot }) => {
     setError(null);
+    if (!PUBLISHABLE_KEY) {
+      setKeyOpen(true);
+      return;
+    }
     setBrowsing(true);
     startOAuthRedirect(PUBLISHABLE_KEY, REDIRECT_URI, options, returnData);
   };
@@ -253,7 +259,7 @@ export default function App() {
 
   return (
     <>
-      <Header user={user} />
+      <Header user={user} onApiKey={() => setKeyOpen(true)} />
 
       {error && (
         <div className="banner banner-error banner-top">
@@ -331,6 +337,7 @@ export default function App() {
         </main>
       )}
 
+      {keyOpen && <ApiKeyDialog onClose={() => setKeyOpen(false)} />}
       {flashOpen && <FlashDialog presets={presets} onClose={() => setFlashOpen(false)} />}
     </>
   );
