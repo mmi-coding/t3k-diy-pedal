@@ -15,7 +15,7 @@ export function Splash({ signedIn, busy, onContinue }: Props) {
         <span className="splash-pedal">DIY PEDAL</span>
       </div>
       <p className="splash-copy">
-        Load NAM captures and cab IRs from TONE3000 onto the four presets of your DIY pedal over USB.
+        Load NAM captures and cab IRs from TONE3000 onto the presets of your DIY pedal over USB.
         Open source hardware and firmware for makers.
       </p>
       <button className="btn btn-primary" disabled={busy} onClick={onContinue}>

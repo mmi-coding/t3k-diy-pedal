@@ -1,12 +1,12 @@
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useRef } from 'react';
 import { X } from 'lucide-react';
 import { PUBLISHABLE_KEY, REDIRECT_URI } from './config';
 import { startOAuthRedirect, consumeOAuthCallback, hasOAuthCallback } from './tone3000-client';
 import type { OAuthOptions } from './tone3000-client';
 import { t3kClient } from './client';
 import type { Model, EmbeddedUser } from './types';
-import type { Preset, BlockKind, NamKind, Slot } from './lib/flash';
-import { analyzeNamFile, isPedalCompatible, emptyPresets, isNamFile, isIrFile, isNamKind } from './lib/flash';
+import type { Preset, BlockKind, NamBlock, Slot } from './lib/flash';
+import { analyzeNamFile, isPedalCompatible, emptyPreset, emptyPresets, MAX_PRESETS, isNamFile, isIrFile, isNamKind } from './lib/flash';
 import { PEDAL_WEIGHT_COUNT } from './lib/namb';
 import { readBankDirectory } from './lib/serial';
 import { resolvePedalBank } from './lib/sync';
@@ -38,6 +38,9 @@ const SELECT_OPTIONS: Record<Slot, OAuthOptions> = {
   2: { prompt: 'select_tone', architecture: 2, gears: 'amp_amp-cab_pedal_outboard_cab_experimental', menubar: true, preview: true },
 };
 
+// A full list is up to 256 .nam files: download a few at a time.
+const MAX_DOWNLOADS = 4;
+
 // The last session's presets come back from localStorage (without the parsed
 // .nam, which is re-downloaded once signed in).
 const restored = loadPresets();
@@ -68,12 +71,28 @@ export default function App() {
     setPresets((prev) => prev.map((p, j) => (j === i ? fn(p) : p)));
 
   // Remember the session for next time.
-  useEffect(() => savePresets(presets, selected, previewInput), [presets, selected, previewInput]);
+  // The tone browser leaves the page, so a failed save would lose the list.
+  useEffect(() => {
+    if (!savePresets(presets, selected, previewInput)) {
+      setError('This browser could not save the preset list. Flash before picking another tone, or remove some presets.');
+    }
+  }, [presets, selected, previewInput]);
 
-  // Download and validate a .nam; store the parsed JSON on the block or report why not.
-  const checkNam = async (i: number, kind: NamKind, model: Model) => {
+  // Model ids being downloaded, and the queue that limits how many run at once.
+  const inFlight = useRef(new Set<number>());
+  const active = useRef(0);
+  const waiting = useRef<(() => void)[]>([]);
+
+  // Download and validate a .nam; store the parsed JSON on every block using that
+  // model, or report why not. Blocks are matched by model id because presets can be
+  // moved or removed while the download runs.
+  const checkNam = async (model: Model) => {
+    if (inFlight.current.has(model.id)) return;
+    inFlight.current.add(model.id);
     setCheckCount((c) => c + 1);
     setError(null);
+    if (active.current >= MAX_DOWNLOADS) await new Promise<void>((go) => waiting.current.push(go));
+    else active.current++;
     try {
       const res = await t3kClient.fetchFile(model.model_url);
       if (!res.ok) throw new Error(`Download failed: ${res.status}`);
@@ -81,22 +100,27 @@ export default function App() {
       if (!isPedalCompatible(numWeights)) {
         throw new Error(`${architecture} model with ${numWeights} weights. The pedal runs A2-Lite models only (${PEDAL_WEIGHT_COUNT} weights).`);
       }
-      updatePreset(i, (p) => (p[kind]?.model.id === model.id ? { ...p, [kind]: { ...p[kind]!, namJson } } : p));
+      const fill = <B extends NamBlock | null>(b: B): B => (b && b.model.id === model.id ? { ...b, namJson } : b);
+      setPresets((prev) => prev.map((p) => ({ ...p, nam: fill(p.nam), nam2: fill(p.nam2) })));
     } catch (err) {
       setError(`${model.name}: ${(err as Error).message}`);
     } finally {
+      // Hand the download slot straight to the next one waiting.
+      const next = waiting.current.shift();
+      if (next) next();
+      else active.current--;
+      inFlight.current.delete(model.id);
       setCheckCount((c) => c - 1);
     }
   };
 
   // Re-validate every NAM block that has no parsed .nam yet (restored or synced).
   const checkPending = (list: Preset[]) => {
-    list.forEach((p, i) => {
-      for (const kind of ['nam', 'nam2'] as const) {
-        const b = p[kind];
-        if (b && b.namJson == null) checkNam(i, kind, b.model);
+    for (const p of list) {
+      for (const b of [p.nam, p.nam2]) {
+        if (b && b.namJson == null) checkNam(b.model);
       }
-    });
+    }
   };
 
   // Read the bank directory off the plugged-in pedal and rebuild the presets from it.
@@ -123,7 +147,7 @@ export default function App() {
     const i = selected;
     if (isNamKind(block)) {
       updatePreset(i, (p) => (p[block] ? { ...p, [block]: { ...p[block]!, model, namJson: null } } : p));
-      checkNam(i, block, model);
+      checkNam(model);
     } else {
       updatePreset(i, (p) => (p.ir ? { ...p, ir: { ...p.ir, model } } : p));
     }
@@ -179,7 +203,7 @@ export default function App() {
           // Slot 2 holds one block: a new NAM replaces any IR, and vice versa.
           updatePreset(i, (p) => ({ ...p, ir: kind === 'nam2' ? null : p.ir, [kind]: { ...blk, namJson: null } }));
           setLoading(false);
-          await checkNam(i, kind, models[0]);
+          await checkNam(models[0]);
         } else {
           updatePreset(i, (p) => ({ ...p, nam2: null, ir: blk }));
         }
@@ -211,6 +235,26 @@ export default function App() {
   const enter = () => (signedIn ? setEntered(true) : open(LOGIN_OPTIONS));
   const select = (slot: Slot) => open(SELECT_OPTIONS[slot], { preset: selected, slot });
   const remove = (kind: BlockKind) => updatePreset(selected, (p) => ({ ...p, [kind]: null }));
+
+  const addPreset = () => {
+    if (presets.length >= MAX_PRESETS) return;
+    setPresets([...presets, emptyPreset()]);
+    setSelected(presets.length);
+    setBlock('nam');
+  };
+  const removePreset = () => {
+    if (presets.length <= 1) return;
+    setPresets(presets.filter((_, i) => i !== selected));
+    setSelected(Math.min(selected, presets.length - 2));
+  };
+  const movePreset = (by: -1 | 1) => {
+    const to = selected + by;
+    if (to < 0 || to >= presets.length) return;
+    const next = [...presets];
+    [next[selected], next[to]] = [next[to], next[selected]];
+    setPresets(next);
+    setSelected(to);
+  };
 
   const preset = presets[selected];
   // Show the chosen block, else fall back to whatever is assigned (block 1 first).
@@ -271,7 +315,11 @@ export default function App() {
             presets={presets}
             selected={selected}
             syncing={syncing}
+            checking={checking}
             firmwareVersion={firmware?.version ?? null}
+            onAdd={addPreset}
+            onRemove={removePreset}
+            onMove={movePreset}
             onSelect={(i) => {
               setSelected(i);
               setBlock('nam');

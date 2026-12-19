@@ -2,15 +2,16 @@
 
 Companion web app for the TONE3000 × Daisy DIY Pedal (T3K Pedal). It loads NAM
 captures and cab IRs from [TONE3000](https://www.tone3000.com) onto the pedal's
-four presets over USB. It also installs the prebuilt firmware, so building a pedal
+presets over USB. It also installs the prebuilt firmware, so building a pedal
 needs no toolchain.
 
 ## Flow
 
 1. **Log in.** TONE3000 OAuth (PKCE), redirecting in the same tab. The session is stored, so returning
    users go straight to the presets.
-2. **Pick a preset.** Drag the on-screen rotary knob (or click an LED) to choose
-   preset 1 to 4.
+2. **Pick a preset.** Click it in the list. The list starts with four and takes up
+   to 128; add, remove and reorder presets below it. The stock firmware and its
+   rotary switch only reach the first four.
 3. **Build the chain.** Each preset is one or two blocks: an A2-Lite NAM capture on
    block 1, and on block 2 either a second A2-Lite capture (e.g. a drive pedal into
    an amp) or a cab IR. Clicking an empty block opens the TONE3000 select flow:
@@ -21,10 +22,10 @@ needs no toolchain.
    under the chain previews the whole preset in the browser (`neural-amp-modeler-wasm`):
    block 1 into block 2, on the same A2-Lite submodel the pedal runs, over a selectable DI
    input.
-4. **Flash.** The app converts each `.nam` to `.namb`, packs a 4-entry bank (format
-   v2) in rotary order (empty presets are zero-size entries), and writes it to QSPI
-   at `0x90600000` over WebUSB (ST DfuSe). The pedal loads whichever preset the
-   rotary points at and lights the LED above it.
+4. **Flash.** The app converts each `.nam` to `.namb`, packs one bank entry per
+   preset (format v2) in list order (empty presets are zero-size entries), and writes it to QSPI
+   at `0x90600000` over WebUSB (ST DfuSe). A model that is
+   still loading or missing blocks the flash rather than being written as empty.
 
 Preset state is kept in `localStorage`, so coming back in the same browser picks up
 where you left off (the `.nam` files are re-downloaded and re-validated on return).
@@ -122,11 +123,8 @@ it offers the install rather than an "update available" prompt.
 
 - `src/App.tsx`: auth, preset chains, tone loading and model validation, sync and restore.
 - `src/components/`: `Splash`, `Header`, `Chain` (NAM / NAM-or-IR tiles), `PresetPreview` (whole-chain
-  play button + input select), `BlockDetail` (tone details + model selector), `Pedal` (faceplate, knob,
-  LEDs, flash, sync and firmware buttons), `FlashDialog`, `FirmwareDialog`.
-- `src/assets/pedal/`: knob and bezel/LED sprites rendered from the enclosure model plus
-  `face.json` (face geometry in mm). Regenerate with
-  `blender -b -P hardware/renders/src/app_face.py` after changing the model.
+  play button + input select), `BlockDetail` (tone details + model selector), `Pedal` (preset list,
+  flash, sync and firmware buttons), `FlashDialog`, `FirmwareDialog`.
 - `src/tone3000-client.ts`: PKCE select flow and authenticated API client.
 - `src/lib/namb.ts`: port of nam-binary-loader `nam2namb`.
 - `src/lib/bank.ts`: port of `pack_models.py` (bank layout, IR pipeline).
@@ -141,9 +139,7 @@ it offers the install rather than an "update available" prompt.
 
 Black and greys with white pill buttons, as in the plugin. Pure red for the LEDs,
 pure yellow only for small accents. Rounded cards and tiles, no hover effects.
-Arial body, Roboto Mono labels. The faceplate is drawn flat from the drill template
-geometry (black print, bare-aluminium LED track) with the knob and chrome bezels rendered
-from the 3D model. Logos are
+Arial body, Roboto Mono labels. Logos are
 from the [TONE3000 API design requirements](https://www.tone3000.com/api#design-requirements).
 Icons are [Lucide](https://lucide.dev). The WASM player ships its own AudioWorklet and wasm
 and finds them via `import.meta.url`, so `vite.config.ts` excludes it from dependency

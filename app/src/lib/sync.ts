@@ -5,7 +5,7 @@
 // are left empty and reported in `warnings`.
 
 import type { Block, NamBlock, Preset } from './flash';
-import { NUM_PRESETS, emptyPresets, isNamFile, isIrFile } from './flash';
+import { DEFAULT_PRESETS, MAX_PRESETS, emptyPresets, isNamFile, isIrFile } from './flash';
 import type { PedalBank } from './serial';
 import type { Model, Tone, PaginatedResponse } from '../types';
 
@@ -32,10 +32,11 @@ async function resolveBlock(client: SyncClient, modelId: number, want: 'nam' | '
 }
 
 export async function resolvePedalBank(bank: PedalBank, client: SyncClient): Promise<SyncResult> {
-  const presets = emptyPresets();
+  const count = Math.min(bank.presets.length, MAX_PRESETS);
+  const presets = emptyPresets(count || DEFAULT_PRESETS);
   const warnings: string[] = [];
 
-  for (let i = 0; i < Math.min(bank.presets.length, NUM_PRESETS); i++) {
+  for (let i = 0; i < count; i++) {
     const entry = bank.presets[i];
     if (!entry.hasNam) continue;
     const warn = (what: string, why: string) => warnings.push(`Preset ${i + 1} (${entry.name || 'unnamed'}): ${what} ${why}`);
@@ -69,5 +70,5 @@ export async function resolvePedalBank(bank: PedalBank, client: SyncClient): Pro
     if (nam) presets[i] = { nam, nam2, ir };
   }
 
-  return { presets, selected: Math.min(bank.current, NUM_PRESETS - 1), warnings };
+  return { presets, selected: Math.min(bank.current, presets.length - 1), warnings };
 }

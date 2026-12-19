@@ -35,10 +35,13 @@ export type Slot = 1 | 2;
 export const slotKind = (p: Preset, slot: Slot): BlockKind | null =>
   slot === 1 ? (p.nam && 'nam') : p.nam2 ? 'nam2' : p.ir ? 'ir' : null;
 
-// Rotary position N loads bank entry N-1, so the bank always has NUM_PRESETS entries.
-export const NUM_PRESETS = 4;
-export const emptyPresets = (): Preset[] =>
-  Array.from({ length: NUM_PRESETS }, () => ({ nam: null, nam2: null, ir: null }));
+// Preset N is bank entry N-1. The list starts at DEFAULT_PRESETS (the four rotary
+// positions of the stock pedal) and can grow to MAX_PRESETS for firmware with more
+// (MIDI program change 0..127).
+export const DEFAULT_PRESETS = 4;
+export const MAX_PRESETS = 128;
+export const emptyPreset = (): Preset => ({ nam: null, nam2: null, ir: null });
+export const emptyPresets = (n = DEFAULT_PRESETS): Preset[] => Array.from({ length: n }, emptyPreset);
 const namReady = (b: NamBlock | null) => b?.namJson != null;
 export const isReady = (p: Preset) => namReady(p.nam) && (p.nam2 === null || namReady(p.nam2));
 
@@ -62,6 +65,13 @@ export async function buildBankImage(
   fetchFile: (modelUrl: string) => Promise<ArrayBuffer>,
 ): Promise<Uint8Array> {
   if (!presets.some(isReady)) throw new Error('No presets assigned');
+
+  // A block that is still loading or failed its check must not be flashed as an empty preset.
+  const unready = presets.flatMap((p, i) => ((p.nam || p.nam2 || p.ir) && !isReady(p) ? [i + 1] : []));
+  if (unready.length) {
+    const list = unready.length > 6 ? `${unready.slice(0, 6).join(', ')} and ${unready.length - 6} more` : unready.join(', ');
+    throw new Error(`Preset ${list}: a model is missing or not loaded. Fix or remove it, then flash again.`);
+  }
 
   const entries: BankPreset[] = [];
   for (const p of presets) {

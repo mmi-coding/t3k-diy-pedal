@@ -399,28 +399,33 @@ h1, h2, h3, p { margin: 0; }
   cursor: pointer;
 }
 
-/* Pedal faceplate: flat face drawn in face millimetres, with rendered knob and bezel sprites
-   on top (see components/Pedal.tsx) */
-.face {
-  display: block;
-  width: 100%;
-  height: auto;
-  margin-bottom: 16px;
-  border-radius: var(--radius);
-  touch-action: none;
-  user-select: none;
-  -webkit-user-select: none;
+/* Preset list in the pedal panel */
+.presets {
+  list-style: none;
+  margin: 0 0 10px;
+  padding: 4px;
+  max-height: 340px;
+  overflow-y: auto;
+  border-radius: 8px;
+  background: var(--bg);
 }
-.face-alu { fill: #e1e2e4; }
-.face-ink { fill: var(--bg); }
-.face-hit { cursor: pointer; }
-.face-hit image { pointer-events: none; }
-.face-lit { opacity: 0; transition: opacity 0.1s; }
-.face-lit.on { opacity: 1; }
-.face-knob-img { transition: transform 0.15s ease-out; pointer-events: none; }
-.face-knob-img.dragging { transition: none; }
-.face-knob { cursor: grab; }
-.face-knob.dragging { cursor: grabbing; }
+.preset-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 8px 10px;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  text-align: left;
+  font-size: 13px;
+}
+.preset-row.on { background: var(--raised); box-shadow: inset 0 0 0 1px var(--yellow); }
+.preset-num { font: 700 12px var(--mono); color: var(--muted); }
+.preset-name { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.preset-tools { display: flex; align-items: center; gap: 8px; margin-bottom: 16px; }
+.preset-tools .btn { flex: 1; }
 .pedal-flash { margin-top: auto; }
 
 /* Dialog */

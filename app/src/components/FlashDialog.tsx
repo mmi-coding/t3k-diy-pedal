@@ -97,7 +97,7 @@ export function FlashDialog({ presets, onClose }: Props) {
               <span className="step-num">1</span>
               <div className="step-body">
                 <strong>Put the pedal in DFU mode</strong>
-                <p>Send the trigger over USB serial. The LEDs blink twice and the pedal resets. Or hold BOOT and tap RESET on the Seed.</p>
+                <p>Send the trigger over USB serial. The LEDs blink twice and the pedal resets. Or start update mode on the pedal itself (with the custom firmware, hold FS3 for 3 s).</p>
                 <button className="btn" disabled={!isWebSerialSupported() || phase.triggering} onClick={() => trigger(phase.bank)}>
                   {phase.triggering ? 'Waiting for pedal' : 'Send DFU trigger'}
                 </button>
@@ -131,8 +131,7 @@ export function FlashDialog({ presets, onClose }: Props) {
         {phase.step === 'done' && (
           <div className="status">
             <p>
-              Flashed {(phase.bytes / 1024).toFixed(1)} KB. The pedal is rebooting and will load the preset the
-              rotary switch points at.
+              Flashed {(phase.bytes / 1024).toFixed(1)} KB. The pedal is rebooting with the new presets.
             </p>
             <button className="btn btn-primary" onClick={onClose}>Done</button>
           </div>
