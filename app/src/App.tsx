@@ -6,13 +6,11 @@ import type { OAuthOptions } from './tone3000-client';
 import { t3kClient } from './client';
 import type { Model, EmbeddedUser } from './types';
 import type { Preset, BlockKind, NamBlock, Slot } from './lib/flash';
-import { analyzeNamFile, isPedalCompatible, emptyPreset, emptyPresets, MAX_PRESETS, isNamFile, isIrFile, isNamKind } from './lib/flash';
+import { analyzeNamFile, isPedalCompatible, bankName, toBankChars, MAX_NAME_LENGTH, emptyPreset, emptyPresets, MAX_PRESETS, isNamFile, isIrFile, isNamKind } from './lib/flash';
 import { PEDAL_WEIGHT_COUNT } from './lib/namb';
 import { readBankDirectory } from './lib/serial';
 import { resolvePedalBank } from './lib/sync';
 import { loadPresets, savePresets } from './lib/store';
-import { loadFirmwareManifest } from './lib/firmware';
-import type { FirmwareManifest } from './lib/firmware';
 import { Header } from './components/Header';
 import { Splash } from './components/Splash';
 import { Chain } from './components/Chain';
@@ -20,7 +18,6 @@ import { BlockDetail } from './components/BlockDetail';
 import { PresetPreview, previewKey, hasBlocks } from './components/PresetPreview';
 import { Pedal } from './components/Pedal';
 import { FlashDialog } from './components/FlashDialog';
-import { FirmwareDialog } from './components/FirmwareDialog';
 import { Spinner } from './components/Spinner';
 
 // This load may be TONE3000 redirecting back from login or the tone browser.
@@ -61,9 +58,6 @@ export default function App() {
   const [browsing, setBrowsing] = useState(returning);
   const [syncing, setSyncing] = useState(false);
   const [flashOpen, setFlashOpen] = useState(false);
-  // The prebuilt firmware this build ships (public/firmware/), if any.
-  const [firmware, setFirmware] = useState<FirmwareManifest | null>(null);
-  const [firmwareOpen, setFirmwareOpen] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [notice, setNotice] = useState<string | null>(null);
 
@@ -157,10 +151,6 @@ export default function App() {
   useEffect(() => {
     if (!t3kClient.isConnected()) return;
     t3kClient.getUser().then(setUser).catch(() => t3kClient.clearTokens());
-  }, []);
-
-  useEffect(() => {
-    loadFirmwareManifest().then(setFirmware);
   }, []);
 
   // Once in, fetch the .nam files for the presets restored from localStorage.
@@ -291,6 +281,18 @@ export default function App() {
               <span className="label">Preset {selected + 1}</span>
               {(loading || browsing) && <Spinner />}
             </div>
+            <label className="preset-rename">
+              <span className="label">Name</span>
+              <input
+                value={preset.name ?? ''}
+                placeholder={bankName(preset.nam?.model.name ?? '') || 'Name shown on the pedal'}
+                maxLength={MAX_NAME_LENGTH}
+                onChange={(e) => {
+                  const name = toBankChars(e.target.value) || undefined;
+                  updatePreset(selected, (p) => ({ ...p, name }));
+                }}
+              />
+            </label>
             <Chain
               preset={preset}
               active={detailKind}
@@ -316,7 +318,6 @@ export default function App() {
             selected={selected}
             syncing={syncing}
             checking={checking}
-            firmwareVersion={firmware?.version ?? null}
             onAdd={addPreset}
             onRemove={removePreset}
             onMove={movePreset}
@@ -326,13 +327,11 @@ export default function App() {
             }}
             onFlash={() => setFlashOpen(true)}
             onSync={syncFromPedal}
-            onFirmware={() => setFirmwareOpen(true)}
           />
         </main>
       )}
 
       {flashOpen && <FlashDialog presets={presets} onClose={() => setFlashOpen(false)} />}
-      {firmwareOpen && firmware && <FirmwareDialog manifest={firmware} onClose={() => setFirmwareOpen(false)} />}
     </>
   );
 }

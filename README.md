@@ -41,7 +41,7 @@ NeuralAmpModelerCore's at float32 rounding level (max abs error 2.4e-7, ESR −1
 | `libDaisy/` | Electrosmith libDaisy (submodule, pinned to a release) |
 | `nam-a2-engine/` | A2-Lite engine and `.namb` reader (submodule) |
 | `daisyConvol/` | VZtec's partitioned convolver for cab IRs (submodule, pinned to v0.1.0) |
-| `app/` | Companion web app, built on the [TONE3000 API](https://www.tone3000.com/api): TONE3000 login, preset builder, WebUSB flashing — see [`app/README.md`](app/README.md) |
+| `app/` | Companion web app, built on the [TONE3000 API](https://www.tone3000.com/api): TONE3000 login, preset builder, WebUSB bank flashing — see [`app/README.md`](app/README.md) |
 | `pack_models.py`, `convert_ir.py`, `pydfu.py` | Command-line preset bank builder and flasher |
 | `hardware/` | KiCad project, Gerbers, BOM, enclosure drill/print files, 3D models, renders — see [`hardware/README.md`](hardware/README.md) |
 | `docs/images/` | Images used in this README |
@@ -175,10 +175,6 @@ the two above.
 ## Flashing
 
 The firmware is a `BOOT_QSPI` application, so the Daisy bootloader must be installed first.
-
-**Without building:** open the [companion app](https://www.tone3000.com/diy-pedal/app) in Chrome or Edge and use
-**Install firmware**. It writes the Daisy bootloader to a new Seed and then the latest release's `t3k_pedal.bin`,
-over USB, and updates a pedal that is already running. See [`app/README.md`](app/README.md#installing-firmware).
 
 **From source:**
 

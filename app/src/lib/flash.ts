@@ -22,6 +22,8 @@ export interface NamBlock extends Block {
 // Preset chain: A2-Lite NAM on block 1; block 2 is a second A2-Lite NAM or a
 // cab IR (mutually exclusive — setting one clears the other).
 export interface Preset {
+  /** Name shown on the pedal. Absent: the first block's model name. */
+  name?: string;
   nam: NamBlock | null;
   nam2: NamBlock | null;
   ir: Block | null;
@@ -44,6 +46,13 @@ export const emptyPreset = (): Preset => ({ nam: null, nam2: null, ir: null });
 export const emptyPresets = (n = DEFAULT_PRESETS): Preset[] => Array.from({ length: n }, emptyPreset);
 const namReady = (b: NamBlock | null) => b?.namJson != null;
 export const isReady = (p: Preset) => namReady(p.nam) && (p.nam2 === null || namReady(p.nam2));
+
+// The bank holds 31 printable ASCII characters. Accents are dropped, anything else is '?'.
+export const MAX_NAME_LENGTH = 31;
+export const toBankChars = (s: string) =>
+  s.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/[^\x20-\x7e]/g, '?').slice(0, MAX_NAME_LENGTH);
+/** A name as written to the bank. Trimmed, because the 'B' directory reply is read line by line. */
+export const bankName = (s: string) => toBankChars(s).trim();
 
 // Firmware treats a zero-size entry as "no model" and passes audio through.
 const EMPTY_PRESET_NAME = '(empty)';
@@ -76,14 +85,14 @@ export async function buildBankImage(
   const entries: BankPreset[] = [];
   for (const p of presets) {
     if (!isReady(p)) {
-      entries.push({ name: EMPTY_PRESET_NAME, namb: new Uint8Array(0), namb2: null, ir: null });
+      entries.push({ name: bankName(p.name ?? '') || EMPTY_PRESET_NAME, namb: new Uint8Array(0), namb2: null, ir: null });
       continue;
     }
     const namb = convertNamToNamb(p.nam!.namJson).data;
     const namb2 = p.nam2 ? convertNamToNamb(p.nam2.namJson).data : null;
     const ir = p.ir ? processIr(await decodeWavChannel0At48k(await fetchFile(p.ir.model.model_url)), 48000) : null;
     entries.push({
-      name: p.nam!.model.name,
+      name: bankName(p.name ?? '') || bankName(p.nam!.model.name),
       namb,
       namb2,
       ir,

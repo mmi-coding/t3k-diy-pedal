@@ -1,12 +1,12 @@
 // Pedal panel: the preset list (add, remove, reorder) plus the flash and sync buttons.
 import { useEffect, useRef } from 'react';
-import { ArrowDown, ArrowUp, Cpu, Download, Plus, Trash2, Zap } from 'lucide-react';
+import { ArrowDown, ArrowUp, Download, Plus, Trash2, Zap } from 'lucide-react';
 import type { Preset } from '../lib/flash';
 import { MAX_PRESETS, isReady } from '../lib/flash';
 import { isWebSerialSupported } from '../lib/serial';
 import { Spinner } from './Spinner';
 
-const presetName = (p: Preset) => p.nam?.model.name ?? (p.nam2 || p.ir ? '(no first block)' : '(empty)');
+const presetName = (p: Preset) => p.name || (p.nam?.model.name ?? (p.nam2 || p.ir ? '(no first block)' : '(empty)'));
 
 function PresetList({ presets, selected, onSelect }: { presets: Preset[]; selected: number; onSelect: (i: number) => void }) {
   const current = useRef<HTMLLIElement>(null);
@@ -34,15 +34,12 @@ interface Props {
   syncing: boolean;
   /** Models are still downloading: the bank can't be built yet. */
   checking: boolean;
-  /** Release tag of the firmware this build can install, or null when it ships none. */
-  firmwareVersion: string | null;
   onSelect: (i: number) => void;
   onAdd: () => void;
   onRemove: () => void;
   onMove: (by: -1 | 1) => void;
   onFlash: () => void;
   onSync: () => void;
-  onFirmware: () => void;
 }
 
 export function Pedal({
@@ -50,14 +47,12 @@ export function Pedal({
   selected,
   syncing,
   checking,
-  firmwareVersion,
   onSelect,
   onAdd,
   onRemove,
   onMove,
   onFlash,
   onSync,
-  onFirmware,
 }: Props) {
   const count = presets.filter(isReady).length;
   const canSync = isWebSerialSupported();
@@ -97,17 +92,6 @@ export function Pedal({
         {syncing ? <Spinner /> : <Download size={14} />}
         {syncing ? 'Reading pedal' : 'Sync from pedal'}
       </button>
-      {firmwareVersion && (
-        <button
-          className="btn btn-block pedal-firmware"
-          disabled={syncing}
-          onClick={onFirmware}
-          title="Install the prebuilt firmware on a new pedal, or update it"
-        >
-          <Cpu size={14} />
-          Install firmware {firmwareVersion}
-        </button>
-      )}
     </aside>
   );
 }

@@ -41,7 +41,7 @@ export function loadPresets(): Stored | null {
     const presets = emptyPresets(list.length || undefined);
     list.forEach((p, i) => {
       if (p && typeof p === 'object') {
-        presets[i] = { nam: stripNam(p.nam ?? null), nam2: stripNam(p.nam2 ?? null), ir: p.ir ?? null };
+        presets[i] = { name: typeof p.name === 'string' ? p.name : undefined, nam: stripNam(p.nam ?? null), nam2: stripNam(p.nam2 ?? null), ir: p.ir ?? null };
       }
     });
     const selected = Number.isInteger(stored.selected) ? Math.min(Math.max(0, stored.selected!), presets.length - 1) : 0;

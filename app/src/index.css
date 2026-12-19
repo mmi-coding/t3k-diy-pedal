@@ -253,7 +253,7 @@ h1, h2, h3, p { margin: 0; }
 .tile-add-1::before { right: 0; }
 .tile-add-2::before { left: 0; }
 .tile-add svg { position: relative; }
-.pedal-sync, .pedal-firmware { margin-top: 8px; }
+.pedal-sync { margin-top: 8px; }
 
 /* Block detail */
 .detail {
@@ -397,6 +397,18 @@ h1, h2, h3, p { margin: 0; }
   appearance: none;
   -webkit-appearance: none;
   cursor: pointer;
+}
+
+.preset-rename { display: flex; align-items: center; gap: 10px; margin-bottom: 16px; }
+.preset-rename input {
+  flex: 1;
+  min-width: 0;
+  height: 36px;
+  padding: 0 12px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--raised);
+  font-size: 13px;
 }
 
 /* Preset list in the pedal panel */
